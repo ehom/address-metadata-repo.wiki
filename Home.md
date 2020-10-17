@@ -2,7 +2,7 @@ Welcome to the postal-address-data wiki!
 
 # Notes
 
-## Important Endpoints
+## Important Google Address Data Service Endpoints
 
 Returns the list of countries supported
 
