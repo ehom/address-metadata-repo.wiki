@@ -4,7 +4,7 @@ Welcome to the postal-address-data wiki!
 
 ## Important Google Address Data Service Endpoints
 
-Returns the list of countries supported
+Return the list of countries supported
 
 [`https://chromium-i18n.appspot.com/ssl-address/data`](https://chromium-i18n.appspot.com/ssl-address/data)
 
